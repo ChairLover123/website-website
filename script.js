@@ -29,3 +29,44 @@ document.addEventListener("fullscreenchange", () => {
         ? "✕ Exit Fullscreen"
         : "⛶ Enlarge Model";
 });
+const processCards = document.querySelectorAll(".process-card");
+
+const videoContainer = document.getElementById("process-video");
+const videoPlayer = document.getElementById("process-player");
+const videoSource = document.getElementById("process-source");
+const videoTitle = document.getElementById("video-title");
+
+processCards.forEach(card => {
+
+    card.addEventListener("click", () => {
+
+        // Remove previous active selection
+        processCards.forEach(item => {
+            item.classList.remove("active");
+        });
+
+        // Highlight selected card
+        card.classList.add("active");
+
+        // Stop previous video
+        videoPlayer.pause();
+
+        // Load selected video
+        videoSource.src = card.dataset.video;
+        videoPlayer.load();
+
+        // Update heading
+        videoTitle.textContent = card.dataset.title;
+
+        // Display video section
+        videoContainer.classList.add("visible");
+
+        // Scroll towards video
+        videoContainer.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+
+    });
+
+});
