@@ -140,14 +140,65 @@
         </div>
       </div>
     </div>
-    <div class="collection-process">
-      <h2>Operating Process</h2>
+  <div class="collection-process">
+
+      <h2>Collection Process</h2>
+
       <div class="process-grid">
-        <div class="process-card"><span>01</span><h3>Identification & Assessment</h3><p>The vehicle uses its visual sensor system to detect waste materials in the environment and assess their characteristics.</p></div>
-        <div class="process-card"><span>02</span><h3>Retrieval</h3><p>The mechanical retrieval system collects the waste materials and retains the waste until disposal is available.</p></div>
-        <div class="process-card"><span>03</span><h3>Transport</h3><p>The vehicle transports the collected waste materials to a designated disposal area, where load is dropped off.</p></div>
+
+          <button class="process-card"
+              data-video="videos/identify.mp4"
+              data-title="Identification & Assessment">
+
+              <span>01 / DETECTION</span>
+              <h3>Identify & Assess</h3>
+              <p>
+                  The vision system identifies potential
+                  plastic waste and assesses its suitability
+                  for retrieval.
+              </p>
+          </button>
+
+          <button class="process-card"
+              data-video="videos/retrieve.mp4"
+              data-title="Waste Retrieval">
+
+              <span>02 / RETRIEVAL</span>
+              <h3>Retrieve</h3>
+              <p>
+                  The retrieval mechanism collects
+                  suitable waste.
+              </p>
+          </button>
+
+          <button class="process-card"
+              data-video="videos/transport.mp4"
+              data-title="Waste Transportation">
+
+              <span>03 / TRANSPORT</span>
+              <h3>Transport</h3>
+              <p>
+                  The collected waste is transported
+                  to the designated disposal station.
+              </p>
+          </button>
+
       </div>
-    </div>
+
+      <!-- Video display -->
+
+      <div class="process-video" id="process-video">
+
+          <h3 id="video-title">Select a process to begin</h3>
+
+          <video id="process-player" controls preload="metadata">
+              <source id="process-source" src="" type="video/mp4">
+              Your browser does not support video playback.
+          </video>
+
+      </div>
+
+  </div>
     <div class="section-heading">
       <h2>Operating Envelope & Limitations</h2>
       <p>Due to current development constraints, the system has limited capacity and weight limitations. These limitations may affect the system's performance in certain environments or under specific operating conditions.</p>
