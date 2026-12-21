@@ -52,8 +52,18 @@ processCards.forEach(card => {
         videoPlayer.pause();
 
         // Load selected video
+        // Load and play selected video
         videoSource.src = card.dataset.video;
+
+        videoPlayer.loop = true;
+        videoPlayer.muted = true;
+        videoPlayer.controls = true;
+
         videoPlayer.load();
+
+        videoPlayer.play().catch(error => {
+            console.log("Autoplay was prevented:", error);
+        });
 
         // Update heading
         videoTitle.textContent = card.dataset.title;
