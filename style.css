@@ -216,7 +216,7 @@ h2, h3 { line-height: 1.25; }
 .spec-card p { font-size: 13px; }
 .collection-process { margin-top: 88px; }
 .collection-process > h2 { margin-bottom: 28px; text-align: center; font-size: 29px; }
-.process-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .process-card { padding: 22px; }
 .process-card h3 { font-size: 17px; }
 .process-card p { font-size: 13px; }
