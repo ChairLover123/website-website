@@ -461,3 +461,87 @@ h2, h3 { line-height: 1.25; }
         grid-template-columns: repeat(2, 1fr);
     }
 }
+/* Financial budget section */
+
+.budget-summary {
+    margin: 35px 0;
+    padding: 30px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.budget-summary h2 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    margin: 12px 0;
+}
+
+.budget-summary h2 span {
+    font-size: 1rem;
+    color: var(--muted);
+}
+
+.budget-summary p:last-child {
+    color: var(--muted);
+}
+
+.budget-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.budget-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.budget-table th {
+    background: var(--panel-strong);
+    color: var(--text);
+    padding: 18px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.budget-table td {
+    padding: 20px 18px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    vertical-align: top;
+}
+
+.budget-table td:first-child {
+    color: var(--text);
+    min-width: 150px;
+}
+
+.budget-table td:last-child {
+    color: var(--text);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.budget-table tfoot td {
+    background: var(--panel-strong);
+    color: var(--text);
+    font-weight: 700;
+}
+
+.budget-note {
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+    .budget-summary {
+        padding: 22px;
+    }
+}
