@@ -300,11 +300,12 @@
          Clearly distinguish measured results from targets or estimates.]</p>
     </div>
     <div class="development-note">
+      <h2>Development Notes</h2>
       <p>The drone itself is incapable of lifting objects of significant weight, further development will hopefully permit the drone to carry heavier payloads. </p>
     </div>
     <div class="section-heading">
       <h2>Next Steps</h2>
-      <p>[Describe the next development milestones and measurable success criteria.]</p>
+      <p>The next steps for the AERIS project include further testing and refinement of the retrieval mechanism, as well as expanding the testing scope to include more diverse environments whilst improving the ability to carry heavier payloads.</p>
     </div>
   </section>
 
@@ -335,30 +336,122 @@
   </section>
 
   <!-- 8. FINANCES -->
-  <section class="section" id="finances">
+<section class="finances section" id="finances">
+
     <div class="section-heading">
-      <p class="eyebrow">07 / FINANCIAL PLAN</p>
-      <h1>Costs, Funding & Sustainability</h1>
-      <p>[Summarise the financial assumptions and the resources required to develop and deploy AERIS.]</p>
+        <p class="eyebrow">07 / FINANCIAL PLANNING</p>
+        <h1>Project Finances</h1>
+        <p>
+            An overview of the estimated hardware and material
+            costs required for the development of AERIS.
+        </p>
     </div>
-    <div class="problem-grid">
-      <div class="problem-card"><h3>Development Costs</h3><p>[Research, design, prototyping, testing, and labour estimates.]</p></div>
-      <div class="problem-card"><h3>Production Costs</h3><p>[Components, assembly, software, and estimated cost per unit.]</p></div>
-      <div class="problem-card"><h3>Operating Costs</h3><p>[Maintenance, repairs, energy, training, and ongoing support.]</p></div>
+
+    <div class="budget-summary">
+        <p class="eyebrow">ESTIMATED HARDWARE BUDGET</p>
+        <h2>¥5,684.80 <span>RMB</span></h2>
+        <p>Estimated expenditure across five primary categories.</p>
     </div>
-    <div class="section-heading">
-      <h2>Revenue Model</h2>
-      <p>[Explain who pays, what they pay for, and whether the model is a sale,
-         service contract, lease, subscription, or another approach.]</p>
+
+    <div class="budget-table-wrapper">
+        <table class="budget-table">
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Components & Specifications</th>
+                    <th>Purpose</th>
+                    <th>Estimated Cost</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td><strong>Aircraft Platform</strong></td>
+                    <td>
+                        T-Motor F90 KV1300 motors ×4;
+                        T-Motor V50A ESC ×1;
+                        Gemfan 7040 propellers ×4;
+                        T2 tilt servos ×2;
+                        PTK 7308H servos ×4;
+                        Hobbywing 10A high-voltage BEC ×1;
+                        airspeed sensor ×1.
+                    </td>
+                    <td>
+                        Provides propulsion, manoeuvrability
+                        and the components for the tilting-rotor system.
+                    </td>
+                    <td>¥2,274.40</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Flight Controller</strong></td>
+                    <td>
+                        Pixhawk 6C, PM02 power module
+                        and M10 GPS ×1 set.
+                    </td>
+                    <td>
+                        Manages flight control, navigation
+                        and vehicle stabilisation.
+                    </td>
+                    <td>¥1,268.00</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Companion Computer</strong></td>
+                    <td>
+                        Orange Pi 5 Pro kit ×1;
+                        Hobbywing 5A UBEC module ×1.
+                    </td>
+                    <td>
+                        Performs onboard processing,
+                        waste detection and target identification.
+                    </td>
+                    <td>¥1,641.00</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Camera</strong></td>
+                    <td>
+                        150° fisheye wide-angle camera ×1.
+                    </td>
+                    <td>
+                        Captures the surrounding environment
+                        and provides visual input for onboard processing.
+                    </td>
+                    <td>¥165.00</td>
+                </tr>
+
+                <tr>
+                    <td><strong>Materials & Consumables</strong></td>
+                    <td>
+                        Bambu Lab ASA 3D-printing filament ×4.
+                    </td>
+                    <td>
+                        Provides material for manufacturing
+                        the aircraft structure.
+                    </td>
+                    <td>¥336.40</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="3">Total Estimated Hardware Cost</td>
+                    <td>¥5,684.80</td>
+                </tr>
+            </tfoot>
+        </table>
     </div>
-    <div class="section-heading">
-      <h2>Funding Strategy</h2>
-      <p>[Identify plausible funding sources and what each funding stage would pay for.]</p>
-    </div>
-    <div class="section-heading">
-      <h2>Financial Viability</h2>
-      <p>[Show the assumptions behind pricing, costs, demand, and long-term sustainability.]</p>
-    </div>
+
+    <p class="budget-note">
+        Note: All figures are preliminary estimates in RMB.
+        This breakdown covers the listed hardware and materials
+        only, excluding other potential development,
+        testing, maintenance and operational expenses.
+    </p>
+
+</section>
+
   </section>
 
   <!-- 9. ENVIRONMENTAL IMPACT -->
