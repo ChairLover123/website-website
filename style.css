@@ -413,4 +413,50 @@ h2, h3 { line-height: 1.25; }
     max-height: 550px;
     border-radius: 10px;
     background: #000;
+}.technology-stack {
+    margin: 60px 0;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tech-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+
+.tech-card img {
+    width: 100%;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.tech-card h3 {
+    margin-bottom: 10px;
+}
+
+.tech-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
