@@ -140,70 +140,74 @@
         </div>
       </div>
     </div>
-  <div class="collection-process">
 
-      <h2>Collection Process</h2>
+<div class="collection-process">
 
-      <div class="process-grid">
+    <h2>Collection Process</h2>
 
-          <button class="process-card"
-              data-video="videos/identify.mp4"
-              data-title="Identification & Assessment">
+    <div class="process-list">
 
-              <span>01 / DETECTION</span>
-              <h3>Identify & Assess</h3>
-              <p>
-                  The vision system identifies potential
-                  plastic waste and assesses its suitability
-                  for retrieval.
-              </p>
-          </button>
+        <!-- Step 1 -->
+        <div class="process-item">
 
-          <button class="process-card"
-              data-video="videos/retrieve.mp4"
-              data-title="Waste Retrieval">
+            <div class="process-info">
+                <span>01 / DETECTION</span>
+                <h3>Identify & Assess</h3>
+                <p>
+                    The vision system identifies potential
+                    plastic waste and assesses its suitability
+                    for retrieval.
+                </p>
+            </div>
 
-              <span>02 / RETRIEVAL</span>
-              <h3>Retrieve</h3>
-              <p>
-                  The retrieval mechanism collects
-                  suitable waste.
-              </p>
-          </button>
+            <video controls muted loop preload="metadata">
+                <source src="videos/identify.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
 
-          <button class="process-card"
-              data-video="videos/transport.mp4"
-              data-title="Waste Transportation">
+        </div>
 
-              <span>03 / TRANSPORT</span>
-              <h3>Transport</h3>
-              <p>
-                  The collected waste is transported
-                  to the designated disposal station.
-              </p>
-          </button>
+        <!-- Step 2 -->
+        <div class="process-item">
 
-      </div>
+            <div class="process-info">
+                <span>02 / RETRIEVAL</span>
+                <h3>Retrieve</h3>
+                <p>
+                    The retrieval mechanism collects
+                    suitable waste.
+                </p>
+            </div>
 
-      <!-- Video display -->
+            <video controls muted loop preload="metadata">
+                <source src="videos/retrieve.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
 
-      <div class="process-video" id="process-video">
+        </div>
 
-          <h3 id="video-title">Select a process to begin</h3>
+        <!-- Step 3 -->
+        <div class="process-item">
 
-          <video id="process-player" controls preload="metadata">
-              <source id="process-source" src="" type="video/mp4">
-              Your browser does not support video playback.
-          </video>
+            <div class="process-info">
+                <span>03 / TRANSPORT</span>
+                <h3>Transport</h3>
+                <p>
+                    The collected waste is transported
+                    to the designated disposal station.
+                </p>
+            </div>
 
-      </div>
+            <video controls muted loop preload="metadata">
+                <source src="videos/transport.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
 
-  </div>
-    <div class="section-heading">
-      <h2>Operating Envelope & Limitations</h2>
-      <p>Due to current development constraints, the system has limited capacity and weight limitations. These limitations may affect the system's performance in certain environments or under specific operating conditions.</p>
+        </div>
+
     </div>
-  </section>
+
+</div>
 
   <!-- 5. TECHNOLOGY: TECHNICAL REALISM -->
   <section class="technology section" id="technology">
