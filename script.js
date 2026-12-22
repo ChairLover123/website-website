@@ -35,7 +35,25 @@ const videoContainer = document.getElementById("process-video");
 const videoPlayer = document.getElementById("process-player");
 const videoSource = document.getElementById("process-source");
 const videoTitle = document.getElementById("video-title");
+// Initialise default video
+videoSource.src = "videos/identify.mp4";
 
+videoPlayer.loop = true;
+videoPlayer.muted = true;
+videoPlayer.controls = true;
+
+videoPlayer.load();
+
+// Set default title
+videoTitle.textContent = "Identification & Assessment";
+
+// Highlight first process card
+if (processCards.length > 0) {
+    processCards[0].classList.add("active");
+}
+
+// Display video container
+videoContainer.classList.add("visible");
 processCards.forEach(card => {
 
     card.addEventListener("click", () => {
